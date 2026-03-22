@@ -207,6 +207,14 @@ See the `docs/` folder for detailed documentation:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
+## Contributors
+This work is done as a course project with my teammates
+1. Thanh Khoi Nguyen (me) 
+2. Thanh Nhan Vo
+3. Trong Dai Phan 
+4. Minh Anh Dang
+
+
 ## 📄 License
 
 This project is private and proprietary.
